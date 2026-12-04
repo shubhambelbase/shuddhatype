@@ -54,13 +54,16 @@ Customize primary hotkeys (`Ctrl+Alt+Space`, `Ctrl+Space`, `Alt+\``, `Pause`), S
 ## Browser Extension Screenshots (Chrome, Edge & Firefox)
 
 ### Inline Candidate Popup on Any Website
-![ShuddhaType browser extension inline candidate bar while typing Nepali in a webpage](screenshots/extension/01-inline-typing-candidates.png)
+![ShuddhaType browser extension inline candidate bar while typing Nepali in a webpage](screenshots/extension/01-inline-typing.png)
 
 ### Live Nepal Academy Orthography Underlines & Fixes
-![ShuddhaType browser extension highlighting Nepali spelling and padyog spacing issues inline](screenshots/extension/02-orthography-linter-overlay.png)
+![ShuddhaType browser extension highlighting Nepali spelling and padyog spacing issues inline](screenshots/extension/02-spelling-popover.png)
+
+### Extension Popup & Per-Site Controls
+![ShuddhaType browser extension popup with quick toggle and per-site pause controls](screenshots/extension/03-extension-popup.png)
 
 ### Side Studio Panel & Quick Controls
-![ShuddhaType browser extension Side Studio panel alongside a webpage](screenshots/extension/05-extension-side-studio.png)
+![ShuddhaType browser extension Side Studio panel alongside a webpage](screenshots/extension/04-side-studio.png)
 
 ---
 
