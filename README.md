@@ -3,9 +3,10 @@
 **ShuddhaType** (*शुद्धटाइप*) is a free, offline-first Romanized Nepali typing app for **Windows 10/11**, **Chrome**, **Microsoft Edge**, **Firefox**, and any modern web browser. Type Nepali phonetically in English letters (e.g. `namaste` → `नमस्ते`), check spelling against **Nepal Academy** (*नेपाल प्रज्ञा प्रतिष्ठान*) rules, and convert between **Preeti** and **Nepali Unicode** without ads, accounts, or cloud keystroke tracking.
 
 - **Official Website:** [ShuddhaType Official Site](https://shuddhatype.space)
-- **Windows Download (`.exe` / `.zip`):** [Download for Windows 10/11](https://shuddhatype.space/download)
+- **Microsoft Store (Windows 10/11):** [Get ShuddhaType on Microsoft Store](https://apps.microsoft.com/store/detail/9N1Q6J0W5MNP?cid=DevShareMCLPCS) · [Portable `.zip`](https://shuddhatype.space/download)
 - **Chrome Web Store:** [Install for Chrome](https://chromewebstore.google.com/detail/bahbadkbmfpfkbogndnpbppiboojlcon)
 - **Microsoft Edge Add-ons:** [Install for Edge](https://microsoftedge.microsoft.com/addons/detail/jldcjjdfamfjhhcekpopbejlcobidekm)
+- **Firefox Add-ons (AMO):** [Install for Firefox](https://addons.mozilla.org/addon/shuddhatype-nepali-typing/)
 - **Online Writing Studio:** [Open Browser Writing Studio](https://shuddhatype.space/studio)
 
 ---
@@ -14,10 +15,10 @@
 
 | Platform | What It Includes | Install / Access |
 |---|---|---|
-| **Windows 10 / 11 Desktop** | System-tray IME (`Ctrl+Alt+Space`), works in Microsoft Word, Excel, Notepad & any app, standalone Writing Studio & Preeti Converter | [Download Setup `.exe` / Portable `.zip`](https://shuddhatype.space/download) |
+| **Windows 10 / 11 Desktop** | System-tray IME (`Ctrl+Alt+Space`), works in Microsoft Word, Excel, Notepad & any app, standalone Writing Studio & Preeti Converter | [Microsoft Store](https://apps.microsoft.com/store/detail/9N1Q6J0W5MNP?cid=DevShareMCLPCS) · [Portable `.zip`](https://shuddhatype.space/download) |
 | **Google Chrome** | Inline Romanized Nepali typing in Gmail & web forms, live spelling check, Side Studio panel (`Ctrl+Shift+Y`) | [Chrome Web Store](https://chromewebstore.google.com/detail/bahbadkbmfpfkbogndnpbppiboojlcon) |
 | **Microsoft Edge** | Inline Romanized Nepali typing, per-site pause, Side Studio panel (`Ctrl+Shift+Y`) | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jldcjjdfamfjhhcekpopbejlcobidekm) |
-| **Mozilla Firefox** | MV3 add-on package with zero telemetry (`data_collection_permissions: none`) | [Firefox `.zip` Download](https://shuddhatype.space/download#extensions) |
+| **Mozilla Firefox** | MV3 add-on with zero telemetry (`data_collection_permissions: none`) | [Firefox Add-ons (AMO)](https://addons.mozilla.org/addon/shuddhatype-nepali-typing/) |
 | **Web & Mobile Studio** | No-install browser studio for Android, iPhone, macOS & Linux with `.txt`/`.docx` export | [Open Writing Studio](https://shuddhatype.space/studio) |
 
 ---
