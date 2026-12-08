@@ -99,11 +99,17 @@ Customize primary hotkeys (`Ctrl+Alt+Space`, `Ctrl+Space`, `Alt+\``, `Pause`), S
 ---
 
 ## Online Tools & Documentation
+- [Product Walkthrough Video (23s) & Live Demo](https://shuddhatype.space/#platforms)
 - [Writing Studio (No Install)](https://shuddhatype.space/studio)
+- [Word (`.docx`) Preeti ↔ Unicode Converter](https://shuddhatype.space/docx-preeti-converter) *(preserves tables & layout locally in browser)*
 - [Preeti to Unicode Converter](https://shuddhatype.space/preeti-to-unicode)
+- [Fix Broken Preeti PDF & Word Text](https://shuddhatype.space/fix-broken-preeti)
+- [Kantipur to Unicode Converter](https://shuddhatype.space/kantipur-to-unicode)
 - [Unicode to Preeti Converter](https://shuddhatype.space/unicode-to-preeti)
 - [Roman to Preeti Converter](https://shuddhatype.space/roman-to-preeti)
 - [Nepali Spell Checker (Nepal Academy Rules)](https://shuddhatype.space/nepali-spell-checker)
+- [Type Nepali in Microsoft Word & Windows 11 (Video Demos)](https://shuddhatype.space/type-nepali-in-windows-and-word)
+- [Loksewa Nepali Typing Guide & *Nibedan* Templates](https://shuddhatype.space/guides/loksewa-nepali-typing)
 - [Google Input Tools Alternative Guide for Windows 11](https://shuddhatype.space/guides/google-input-tools-replacement)
 - [Preeti to Unicode Migration Guide](https://shuddhatype.space/guides/preeti-to-unicode-migration)
 - [Nepal Academy Spelling Rules Guide](https://shuddhatype.space/guides/nepal-academy-spelling-rules)
